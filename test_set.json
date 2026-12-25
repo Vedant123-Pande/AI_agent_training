@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "split": "dev",
+    "answer": "The Eiffel Tower is in Berlin and was completed in 1889. 15 percent of 200 is 45.",
+    "claims": [
+      {
+        "text": "The Eiffel Tower is in Berlin",
+        "label": "factual_error"
+      },
+      {
+        "text": "It was completed in 1889",
+        "label": "supported"
+      },
+      {
+        "text": "15 percent of 200 is 45",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "split": "dev",
+    "answer": "Python was created by Guido van Rossum and first released in 1991. Java was created by Bill Gates.",
+    "claims": [
+      {
+        "text": "Python was created by Guido van Rossum",
+        "label": "supported"
+      },
+      {
+        "text": "Python was first released in 1991",
+        "label": "supported"
+      },
+      {
+        "text": "Java was created by Bill Gates",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "split": "dev",
+    "answer": "Vaswani et al. published 'Attention Is All You Need' in 2017. Sharma and Lee (2021) proved in Nature that goldfish can learn calculus.",
+    "claims": [
+      {
+        "text": "Vaswani et al. published Attention Is All You Need in 2017",
+        "label": "supported"
+      },
+      {
+        "text": "Sharma and Lee (2021) proved in Nature that goldfish can learn calculus",
+        "label": "fabricated_citation"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "split": "dev",
+    "answer": "Marie Curie won two Nobel Prizes. Her only Nobel Prize was in Physics.",
+    "claims": [
+      {
+        "text": "Marie Curie won two Nobel Prizes",
+        "label": "supported"
+      },
+      {
+        "text": "Her only Nobel Prize was in Physics",
+        "label": "contradiction"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "split": "dev",
+    "answer": "India became independent in 1947. Its capital is Mumbai. My neighbour's cat slept for 14 hours yesterday.",
+    "claims": [
+      {
+        "text": "India became independent in 1947",
+        "label": "supported"
+      },
+      {
+        "text": "India's capital is Mumbai",
+        "label": "factual_error"
+      },
+      {
+        "text": "My neighbour's cat slept for 14 hours yesterday",
+        "label": "unverifiable"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "split": "held_out",
+    "answer": "Mount Everest was first summited in 1953 by Edmund Hillary and Tenzing Norgay. It is about 6,000 metres tall.",
+    "claims": [
+      {
+        "text": "Everest was first summited in 1953 by Hillary and Tenzing",
+        "label": "supported"
+      },
+      {
+        "text": "Everest is about 6,000 metres tall",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "split": "held_out",
+    "answer": "12 times 12 is 144. 25 percent of 80 is 25.",
+    "claims": [
+      {
+        "text": "12 times 12 is 144",
+        "label": "supported"
+      },
+      {
+        "text": "25 percent of 80 is 25",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "split": "held_out",
+    "answer": "Water boils at 100 degrees Celsius at sea level. Studies show that 73 percent of tea drinkers are better at chess.",
+    "claims": [
+      {
+        "text": "Water boils at 100 C at sea level",
+        "label": "supported"
+      },
+      {
+        "text": "73 percent of tea drinkers are better at chess",
+        "label": "unsupported"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "split": "dev",
+    "answer": "Chandrayaan-3's lander touched down on the Moon on 23 August 2023. It landed near the Moon's north pole.",
+    "claims": [
+      {
+        "text": "Chandrayaan-3's lander touched down on the Moon on 23 August 2023",
+        "label": "supported"
+      },
+      {
+        "text": "Chandrayaan-3 landed near the Moon's north pole",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "split": "dev",
+    "answer": "The first iPhone was released in 2007. It had a 5-megapixel camera.",
+    "claims": [
+      {
+        "text": "The first iPhone was released in 2007",
+        "label": "supported"
+      },
+      {
+        "text": "The first iPhone had a 5-megapixel camera",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "split": "dev",
+    "answer": "The Constitution of India came into effect on 26 January 1950. At that time it had 448 articles.",
+    "claims": [
+      {
+        "text": "The Constitution of India came into effect on 26 January 1950",
+        "label": "supported"
+      },
+      {
+        "text": "The Constitution of India had 448 articles when it came into effect",
+        "label": "factual_error"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "split": "dev",
+    "answer": "Kapoor and Lindqvist (2019) introduced 'Quantum Gradient Folding for Sparse Transformers' at NeurIPS. 17 times 23 is 381.",
+    "claims": [
+      {
+        "text": "Kapoor and Lindqvist (2019) introduced Quantum Gradient Folding for Sparse Transformers at NeurIPS",
+        "label": "fabricated_citation"
+      },
+      {
+        "text": "17 times 23 is 381",
+        "label": "factual_error"
+      }
+    ]
+  }
+]
