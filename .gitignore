@@ -2,3 +2,5 @@
 .venv/
 cache.json
 runs/
+__pycache__/
+demo_script.md
